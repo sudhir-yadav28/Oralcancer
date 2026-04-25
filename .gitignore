@@ -1,0 +1,30 @@
+# --- Datasets (too large for GitHub) ---
+dataset/
+dataset_biopsy/
+
+# --- Trained model weights (~90 MB each — distribute via Releases / HF Hub) ---
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# --- Streamlit / runtime ---
+.streamlit/secrets.toml
+.streamlit/cache/
+*.log
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
